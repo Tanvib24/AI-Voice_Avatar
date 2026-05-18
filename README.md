@@ -2,7 +2,7 @@
 # 🧑‍🚀 3D AI Avatar Project
 
 An interactive **3D AI-powered avatar** built with **React + Three.js + Express + Python TTS**.  
-This project brings an animated digital human to life with facial expressions, lip-sync, and voice responses. 🚀
+This project brings an animated digital human to life with facial expressions, lip-sync, and voice response. 🚀
 
 ---
 
